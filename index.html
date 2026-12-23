@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Café Belém · Cafeteria no Umarizal, Belém</title>
+<meta name="description" content="Café Belém, cafeteria na R. Municipalidade, 869, Umarizal. Veja a vitrine e peça pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Arvo:wght@400;700&family=Merriweather+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--cafe:#21140e;--parede:#b9521c;--banco:#24473a;--rosa:#e9b3a3;--creme:#fbf2e5;--ouro:#f0b95a;--s:clamp(64px,9vw,112px)}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}html{scroll-behavior:smooth}
+body{font:400 17px/1.6 "Merriweather Sans",sans-serif;background:var(--creme);color:var(--cafe)}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Arvo,serif;font-weight:700;line-height:1.08}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+section{padding-block:var(--s)}
+.rot{font:800 12px/1 "Merriweather Sans";letter-spacing:.18em;text-transform:uppercase;color:var(--parede);margin-bottom:18px;display:block}
+.esc .rot{color:var(--ouro)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;background:var(--parede);color:#fff;font:800 15px "Merriweather Sans";text-decoration:none;border-radius:4px;border:0;cursor:pointer;box-shadow:4px 4px 0 var(--cafe)}
+.btn.claro{background:var(--ouro);color:var(--cafe);box-shadow:4px 4px 0 #000}
+nav{position:sticky;top:0;z-index:20;background:var(--cafe);color:var(--creme)}
+nav .w{display:flex;align-items:center;justify-content:space-between;min-height:64px}
+nav b{font:700 20px Arvo,serif}nav small{display:block;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--rosa)}
+nav .btn{min-height:42px;padding:0 18px;font-size:13px;box-shadow:none}
+.hero{background:var(--cafe);color:var(--creme);padding:0}
+.hero .ph{aspect-ratio:4/5;max-height:640px;width:100%;overflow:hidden;background:var(--cafe)}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 70%}
+.hero .tx{padding:48px 20px var(--s)}
+.hero h1{font-size:clamp(40px,11vw,84px);margin-bottom:22px}
+.hero h1 em{font-style:normal;color:var(--ouro)}
+.hero p{max-width:34em;color:#e8d9c6;margin-bottom:30px}
+.faixa{background:var(--ouro);padding:22px 0;border-block:6px solid var(--cafe);color:var(--cafe)}
+.faixa .w{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:baseline;justify-content:center;text-align:center}
+.faixa b{font:700 40px Arvo,serif;line-height:1}
+.vit h2,.casa h2,.gal h2,.dep h2,.ped h2,.duv h2,.hor h2{font-size:clamp(32px,7vw,56px);margin-bottom:18px}
+.vit .intro{max-width:34em;margin-bottom:44px}
+.cards{display:grid;grid-template-columns:minmax(0,1fr);gap:40px}
+.card{background:#fff;border:3px solid var(--cafe);box-shadow:8px 8px 0 var(--parede);min-width:0}
+.card .pic{aspect-ratio:1/1;overflow:hidden}.card .pic img{width:100%;height:100%;object-fit:cover}
+.card .ct{padding:24px 24px 28px}.card .n{font:700 14px Arvo;color:var(--parede)}
+.card h3{font-size:28px;margin:6px 0 8px}.card p{margin-bottom:20px}
+.card .peca{min-height:48px;padding:0 22px;font-size:14px}
+.casa{background:var(--parede);color:#fff}
+.casa .g2c{display:grid;gap:36px;grid-template-columns:minmax(0,1fr)}
+.casa .pic img{width:100%;border:6px solid var(--creme);aspect-ratio:4/5;object-fit:cover;object-position:35% 50%}
+.casa p{margin-bottom:16px}
+.frase{background:var(--banco);color:var(--creme);text-align:center}
+.frase p{font:700 clamp(30px,6.4vw,60px)/1.18 Arvo,serif;max-width:17em;margin-inline:auto}
+.gal .grid{display:grid;gap:20px;grid-template-columns:minmax(0,1fr)}
+.g .pic img{width:100%;aspect-ratio:4/3;object-fit:cover;border:3px solid var(--cafe)}
+.g1 .pic img{aspect-ratio:1/1}.g2 .pic img{aspect-ratio:4/3}.g3 .pic img{aspect-ratio:16/10}.g4 .pic img{aspect-ratio:16/10}
+.dep{background:var(--rosa)}
+blockquote{background:var(--creme);border:3px solid var(--cafe);padding:26px;margin-top:22px;box-shadow:6px 6px 0 var(--cafe)}
+blockquote p{font-size:16px;margin-bottom:14px}
+blockquote footer{font:800 13px "Merriweather Sans";letter-spacing:.06em;color:var(--parede)}
+.ped{background:var(--cafe);color:var(--creme)}
+.ped form{max-width:640px;margin-top:30px}
+.ped fieldset{border:0;padding:0;display:grid;gap:12px;margin-bottom:22px}
+.ped legend{font:700 22px Arvo;margin-bottom:14px}
+.ped label:has(input[type=checkbox]){display:flex;align-items:center;padding:12px 18px;border:2px solid #6b4a37;border-radius:4px}
+.ped label:has(input[type=checkbox]:checked){background:var(--ouro);color:var(--cafe);border-color:var(--ouro);font-weight:800}
+.ped label:has(:focus-visible){outline:3px solid var(--rosa);outline-offset:2px}
+.ped input[type=text]{margin:8px 0 20px;padding:0 14px;border:2px solid #6b4a37;background:#2e1e16;color:var(--creme);border-radius:4px;font-family:inherit}
+.ped [data-msg]{background:#2e1e16;padding:16px;border-left:5px solid var(--ouro);margin-bottom:24px;font-size:15px}
+.duv .lista{max-width:760px;margin-top:30px}
+details{border-top:2px solid var(--cafe)}details:last-child{border-bottom:2px solid var(--cafe)}
+summary{font:700 19px Arvo,serif;padding:12px 0}details p{padding:0 0 20px;max-width:40em}
+.hor{background:var(--banco);color:var(--creme)}
+.hor .g2c{display:grid;gap:40px;grid-template-columns:minmax(0,1fr)}
+.hor table{width:100%;border-collapse:collapse}.hor td{padding:12px 0;border-bottom:1px solid #4d7060}.hor td:last-child{text-align:right;font-weight:800}
+.hor address{font-style:normal;margin-bottom:22px}
+footer.rod{background:var(--cafe);color:#b79c86;text-align:center;font-size:13px;padding:32px 20px 110px}
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:30;transform:translateY(170%);transition:transform .3s}
+.fixo.on{transform:none}.fixo .btn{width:100%}
+@media(min-width:900px){
+ .hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);min-height:680px;align-items:stretch}
+ .hero .ph{order:2;max-height:none;aspect-ratio:auto;height:100%}.hero .tx{order:1;padding:72px 56px 72px max(20px,calc((100vw - 1180px)/2));align-self:center}
+ .cards{grid-template-columns:repeat(2,minmax(0,1fr))}.cards .card:last-child:nth-child(odd){grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr}
+ .casa .g2c,.hor .g2c{grid-template-columns:repeat(2,minmax(0,1fr));align-items:center}
+ .gal .grid{grid-template-columns:repeat(6,minmax(0,1fr))}.g0{grid-column:span 4}.g1{grid-column:span 2}.g2{grid-column:span 2}.g3{grid-column:span 4}.g4{grid-column:1/-1}
+ .g0 .pic img,.g3 .pic img{aspect-ratio:16/10}.g4 .pic img{aspect-ratio:21/9}.deps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}blockquote{margin-top:0}
+ .fixo{display:none}
+}
+</style></head><body>
+<nav><div class="w"><div><b>Café Belém</b><small>Cafeteria · Umarizal</small></div><a data-btn data-botao-topo class="btn" href="https://wa.me/5591991884497?text=Oi%2C%20Caf%C3%A9%20Bel%C3%A9m%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir</a></div></nav>
+<header class="hero">
+ <div class="ph"><img src="img/topo-folhado.jpg" alt="Torta folhada no prato de louça sobre a mesa de madeira" fetchpriority="high"></div>
+ <div class="tx"><span class="rot" style="color:var(--ouro)" data-abre="0">Cafeteria no Umarizal, Belém</span>
+ <h1 data-abre="1">Café, folhado e <em>mesa posta.</em></h1>
+ <p data-abre="2">Croissant, torta folhada, milkshake e chocolate quente na R. Municipalidade. Escolha o que vai hoje e mande o pedido pelo WhatsApp.</p>
+ <div data-abre="3" data-cta-topo><a data-btn class="btn claro" href="https://wa.me/5591991884497?text=Oi%2C%20Caf%C3%A9%20Bel%C3%A9m%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir pelo WhatsApp</a></div></div>
+</header>
+<div class="faixa"><div class="w"><b>4,8</b><span>nota no Google · 468 avaliações</span></div></div>
+<section class="vit"><div class="w"><span class="rot">A vitrine</span><h2>O que sai da cozinha</h2><p class="intro">Cinco coisas que aparecem nas fotos da casa. Toque em pedir e a mensagem já vai pronta para o WhatsApp.</p>
+<div class="cards"><article class="card" data-entra="foto"><div class="pic"><img src="img/folhado.jpg" alt="Torta folhada" loading="lazy"></div><div class="ct"><span class="n">01</span><h3>Torta folhada</h3><p>Massa folhada em camadas, servida no prato de louça.</p><a data-btn class="btn peca" href="https://wa.me/5591991884497?text=Oi%2C%20Caf%C3%A9%20Bel%C3%A9m%21%20Vim%20pelo%20site%20e%20quero%20a%20torta%20folhada.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/croissant.jpg" alt="Croissant recheado" loading="lazy"></div><div class="ct"><span class="n">02</span><h3>Croissant recheado</h3><p>Croissant crocante e amanteigado, com recheio quentinho.</p><a data-btn class="btn peca" href="https://wa.me/5591991884497?text=Oi%2C%20Caf%C3%A9%20Bel%C3%A9m%21%20Vim%20pelo%20site%20e%20quero%20um%20croissant.%20Quais%20recheios%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/milkshake.jpg" alt="Milkshake" loading="lazy"></div><div class="ct"><span class="n">03</span><h3>Milkshake</h3><p>Copo alto com calda de chocolate e chantilly.</p><a data-btn class="btn peca" href="https://wa.me/5591991884497?text=Oi%2C%20Caf%C3%A9%20Bel%C3%A9m%21%20Vim%20pelo%20site%20e%20quero%20um%20milkshake.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/choco.jpg" alt="Chocolate quente" loading="lazy"></div><div class="ct"><span class="n">04</span><h3>Chocolate quente</h3><p>Na taça de vidro, para tomar sem pressa.</p><a data-btn class="btn peca" href="https://wa.me/5591991884497?text=Oi%2C%20Caf%C3%A9%20Bel%C3%A9m%21%20Vim%20pelo%20site%20e%20quero%20um%20chocolate%20quente.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/cafes.jpg" alt="Café com leite na mesa" loading="lazy"></div><div class="ct"><span class="n">05</span><h3>Café com leite na mesa</h3><p>Servido na xícara de vidro, ao lado de folhados e tortinhas.</p><a data-btn class="btn peca" href="https://wa.me/5591991884497?text=Oi%2C%20Caf%C3%A9%20Bel%C3%A9m%21%20Vim%20pelo%20site%20e%20quero%20um%20caf%C3%A9%20com%20algo%20para%20acompanhar.%20O%20que%20tem%20hoje%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+</div></div></section>
+<section class="casa"><div class="w g2c"><div data-entra="foto"><div class="pic"><img src="img/salao.jpg" alt="Salão do Café Belém com piso de ladrilho, banco verde e balcão" loading="lazy"></div></div>
+<div><span class="rot" style="color:var(--creme)">A casa</span><h2>Parede laranja, banco verde, piso de ladrilho</h2><p>O salão é pequeno e aconchegante: mesas de madeira, banco estofado, luminárias penduradas e o balcão com a vitrine logo na entrada.</p><p>Tem mesas do lado de fora também, como contou uma cliente numa avaliação.</p></div></div></section>
+<section class="frase"><div class="w"><p data-palavras>Um café sem pressa, com o croissant na mesa e a conversa em dia.</p></div></section>
+<section class="gal"><div class="w"><span class="rot">Por dentro</span><h2>Detalhes do Café Belém</h2><div class="grid" style="margin-top:34px"><figure class="g g0" data-entra="foto"><div class="pic"><img src="img/vitrine.jpg" alt="Vitrine com bolo na redoma e cesta de pães" loading="lazy"></div></figure><figure class="g g1" data-entra="foto"><div class="pic"><img src="img/logo.jpg" alt="Logo Café Belém no papel de embalagem" loading="lazy"></div></figure><figure class="g g2" data-entra="foto"><div class="pic"><img src="img/parede.jpg" alt="Parede laranja com quadro e luminoso" loading="lazy"></div></figure><figure class="g g3" data-entra="foto"><div class="pic"><img src="img/luzes.jpg" alt="Luminárias do balcão" loading="lazy"></div></figure><figure class="g g4" data-entra="foto"><div class="pic"><img src="img/mesa-doces.jpg" alt="Mesa com doces e croissant" loading="lazy"></div></figure></div></div></section>
+<section class="dep"><div class="w"><span class="rot" style="color:var(--banco)">Quem deu 5 estrelas</span><h2>Palavra de quem já foi</h2><div class="deps"><blockquote data-entra="sobe"><p>Adoramos conhecer o Café Belém! Ambiente muito agradável e aconchegante, atendimento excelente e tudo que pedimos estava muito gostoso. Dá para perceber o cuidado nos detalhes e na qualidade. Foi uma experiência muito boa e com certeza voltaremos quando estivermos em Belém. Super recomendo! ☕️🥰</p><footer>Olinda M. · no Google</footer></blockquote><blockquote data-entra="sobe"><p>Excelente recepção. Música ambiente. Local muito agradável para um bate papo. Comida muito boa.</p><footer>Filipe L. · no Google</footer></blockquote><blockquote data-entra="sobe"><p>⭐⭐⭐⭐⭐<br><br>Tive uma ótima experiência no Café Belém! O ambiente é agradável, acolhedor e ideal para tomar um café com tranquilidade. O atendimento foi excelente: equipe atenciosa, educada e prestativa. Os cafés e os acompanhamentos são muito saborosos, preparados com qualidade e capricho. Com certeza voltarei e recomendo para quem procura um lugar aconchegante para um bom café.</p><footer>Daniele L. · no Google</footer></blockquote></div></div></section>
+<section class="ped esc"><div class="w"><span class="rot">Monte o pedido</span><h2>O que vai hoje?</h2>
+<form data-pedido="5591991884497" data-oi="Oi, Café Belém! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+<fieldset><legend>Marque o que quer</legend>
+<label><input type="checkbox" value="torta folhada" checked>Torta folhada</label><label><input type="checkbox" value="croissant">Croissant</label><label><input type="checkbox" value="milkshake">Milkshake</label><label><input type="checkbox" value="chocolate quente">Chocolate quente</label><label><input type="checkbox" value="café com leite">Café com leite</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Café Belém! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="btn claro" href="https://wa.me/5591991884497" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="duv"><div class="w"><span class="rot">Dúvidas</span><h2>Antes de pedir</h2><div class="lista">
+<details><summary>Como faço o pedido?</summary><p>Marque o que quer no "Monte o pedido" ou toque em pedir num dos itens. A mensagem vai pronta para o WhatsApp do Café Belém.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa do WhatsApp.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Qual o horário?</summary><p>De segunda a sábado, das 8h às 11h e das 16h às 20h. Domingo, das 8h às 13h.</p></details>
+<details><summary>Onde fica?</summary><p>R. Municipalidade, 869, Umarizal, Belém - PA, 66050-350.</p></details>
+<details><summary>Tem mesa do lado de fora?</summary><p>Segundo uma avaliação no Google, sim. O espaço interno tem poucas mesas.</p></details></div></div></section>
+<section class="hor esc"><div class="w g2c"><div><span class="rot">Horário e endereço</span><h2>Venha tomar um café</h2><address>R. Municipalidade, 869<br>Umarizal, Belém - PA, 66050-350</address><a data-btn class="btn claro" href="https://maps.google.com/?cid=12293884296540853469" target="_blank" rel="noopener">Abrir no mapa</a></div>
+<table><tr><td>Segunda a sábado</td><td>8h às 11h<br>16h às 20h</td></tr><tr><td>Domingo</td><td>8h às 13h</td></tr></table></div></section>
+<footer class="rod">Café Belém · Cafeteria · Umarizal, Belém - PA</footer>
+<div class="fixo" id="fixo"><a data-btn class="btn" href="https://wa.me/5591991884497?text=Oi%2C%20Caf%C3%A9%20Bel%C3%A9m%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir pelo WhatsApp</a></div>
+<script>addEventListener("scroll",function(){document.getElementById("fixo").classList.toggle("on",scrollY>700)},{passive:true})</script>
+<script src="kit.js" defer></script></body></html>
